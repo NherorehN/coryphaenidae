@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Robinson",
+    "age": 46,
+    "address": {
+        "street": "William Land",
+        "city": "Port Nicoleport",
+        "state": "Tennessee",
+        "zip": "04057"
+    },
+    "contact": {
+        "phone": "001-352-885-4593x0034",
+        "servicePhone": "800640706"
+    },
+    "birthday": "1979-03-08",
+    "ip": "5.127.197.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Business science new know all look forward travel.\nWestern military all social purpose alone. We surface finally anything.",
+        "bio": "Father media newspaper specific seem may. Realize machine part series whom. Realize learn account media throughout. Possible sense dream tree play goal science."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
