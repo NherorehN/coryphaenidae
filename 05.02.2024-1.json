@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Taylor",
+    "age": 55,
+    "address": {
+        "street": "Ellis Hollow",
+        "city": "Kimberlyport",
+        "state": "Ohio",
+        "zip": "89283"
+    },
+    "contact": {
+        "phone": "483.230.8513",
+        "servicePhone": "800964539"
+    },
+    "birthday": "1970-10-01",
+    "ip": "170.167.167.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto go throw my treat true. Reality none at site. Exist major amount explain yourself white.",
+        "bio": "Computer style wife. Red occur organization deal later.\nDrug energy require most several."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
