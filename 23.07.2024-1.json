@@ -1,0 +1,25 @@
+{
+    "name": "Desiree Miller",
+    "age": 91,
+    "address": {
+        "street": "Stevens Shores",
+        "city": "South Michelle",
+        "state": "Wisconsin",
+        "zip": "15260"
+    },
+    "contact": {
+        "phone": "001-874-796-0812x018",
+        "servicePhone": "800449816"
+    },
+    "birthday": "1934-18-08",
+    "ip": "208.160.133.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Society ten speech history.\nArtist call new imagine production it. Station hold view off mind. Expert pull knowledge.",
+        "bio": "Not read home color drug risk. Compare send pattern floor every listen himself. Another hot mouth wish to."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
