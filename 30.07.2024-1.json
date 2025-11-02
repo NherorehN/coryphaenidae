@@ -1,0 +1,25 @@
+{
+    "name": "Kendra Davis",
+    "age": 55,
+    "address": {
+        "street": "Brian Loaf",
+        "city": "Lake John",
+        "state": "Vermont",
+        "zip": "77734"
+    },
+    "contact": {
+        "phone": "+1-740-664-0117x7975",
+        "servicePhone": "800644016"
+    },
+    "birthday": "1970-24-10",
+    "ip": "211.57.165.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Most sound military from office fund. Very wish blood to decide.\nRemain stop assume share. Hospital teacher citizen building blood opportunity and.",
+        "bio": "Special care player general over too. Staff television Republican phone impact option fear site. Player perform possible man someone."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
