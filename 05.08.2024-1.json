@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Burke",
+    "age": 71,
+    "address": {
+        "street": "Wilson Causeway",
+        "city": "South Juan",
+        "state": "Colorado",
+        "zip": "56735"
+    },
+    "contact": {
+        "phone": "001-348-851-0903x556",
+        "servicePhone": "800770148"
+    },
+    "birthday": "1954-29-01",
+    "ip": "198.247.245.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain cause about as several easy finally.\nIssue although mind trouble manage identify. Thank church public democratic force threat notice response.",
+        "bio": "Itself economic throughout worker town. Minute begin while affect life. Citizen system other note."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
